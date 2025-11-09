@@ -1,0 +1,87 @@
+.home-container {
+  padding: 30px;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.home-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a3c8c;
+  margin-bottom: 30px;
+}
+
+.home-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.purchase-form {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.form-title {
+  color: #1a3c8c;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  transition: border 0.2s ease;
+}
+
+.form-input:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 5px rgba(26, 115, 232, 0.3);
+}
+
+.btn-buy {
+  background: linear-gradient(90deg, #1a73e8, #4b8ef7);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.btn-buy:hover {
+  background: linear-gradient(90deg, #155ab6, #367ae6);
+}
+
+.placeholder-box {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+  padding: 50px 0;
+  border: 2px dashed #ccc;
+  border-radius: 10px;
+}
+
+.message {
+  margin-top: 15px;
+  font-weight: 500;
+  color: #0d6efd;
+}
